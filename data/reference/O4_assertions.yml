@@ -1,0 +1,20 @@
+- id: calai_bakeoff_O4
+  query: Look through my emails, chats and meetings and let me know what are the top 3 things I need to get done
+  segmentOne: Bakeoff
+  segmentTwo: O.4
+  assertions:
+  - text: There are 3 items or less in the response.
+    level: critical
+  - text: Item 1 has a task that the user needs to do.
+    level: critical
+  - text: Item 2 has a task that the user needs to do.
+    level: critical
+  - text: Item 3 has a task that the user needs to do.
+    level: critical
+  - text: Item 1 has a reason for the priority.
+    level: critical
+  - text: Item 2 has a reason for the priority.
+    level: critical
+  - text: Item 3 has a reason for the priority.
+    level: critical
+  timestamp: "2025-07-29T17:00:00.000Z"
